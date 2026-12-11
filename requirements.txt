@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+gunicorn
+sqlalchemy>=2.0
+alembic
+psycopg[binary]
+pydantic[email]>=2.0
+pydantic-settings
+python-multipart
+PyJWT
+pwdlib[argon2]
+aiogram>=3.0
+httpx
+tzdata
+pytest
+ruff
